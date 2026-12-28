@@ -3,7 +3,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Gabriel%20Ferrari&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Back-End%20Developer%20%7C%20Java%20%7C%20Python&descAlignY=58&descSize=18&animation=fadeIn)
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+Ferrari+%F0%9F%91%8B;Back-End+Developer+%7C+Java+%7C+Python;APIs+REST+com+testes+e+Docker;Desenvolvimento+com+IA+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Gabriel+Ferrari+%F0%9F%91%8B;Back-End+Developer+%7C+Java+%7C+Python;APIs+REST+com+testes+automatizados;Desenvolvimento+com+IA+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -41,10 +41,9 @@ class GabrielFerrari:
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| **Radar Legislativo** (TCC) | API REST com mais de 20 endpoints sobre dados abertos da Câmara dos Deputados, com JWT, OpenAPI e 65 testes automatizados | Python · Django REST Framework · PostgreSQL · Docker |
+| **Radar Legislativo** (TCC) | API REST com mais de 20 endpoints sobre dados abertos da Câmara dos Deputados, com JWT, OpenAPI e 64 testes automatizados | Python · PostgreSQL · JWT · Pytest |
 | **Fábrica Cartoon** | Pipeline que transforma roteiros em vídeos animados, orquestrado por um agente LLM | TypeScript · Node.js · React/Remotion |
 | **CinemaApp** | Sistema de gestão de cinema com API REST e persistência em banco relacional | Java · Spring Boot · JPA/Hibernate |
-| **Monitor de CVEs** *(em desenvolvimento)* | API que coleta vulnerabilidades do NVD, com resumos por IA e alertas | Java · Spring Boot · Spring AI · PostgreSQL |
 
 ---
 
@@ -60,7 +59,6 @@ class GabrielFerrari:
 
 ### 🏗️ Frameworks
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -70,7 +68,6 @@ class GabrielFerrari:
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ⚙️ DevOps & Testes
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
